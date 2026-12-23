@@ -3,21 +3,6 @@
 ## Project overview
 This practical evaluates decision-tree classification on scikit-learn's built-in Wine dataset, compares tree complexity, selects hyperparameters using cross-validation, evaluates once on a held-out test set, and calculates regression metrics on a separate numeric example.
 
-## Folder structure
-```text
-week-04/
-├── decision_tree_evaluation.py
-├── requirements.txt
-├── README.md
-├── walkthrough/
-│   └── walkthrough.py
-└── outputs/
-    ├── run_output.txt
-    ├── metrics.json
-    ├── confusion_matrix.png
-    └── selected_tree.png
-```
-
 ## Setup and execution
 Python 3.10+ is recommended.
 
